@@ -10,7 +10,7 @@
 - **BUIDL name:** AutoDCA — Set-and-Forget Dollar-Cost Averaging
 - **Tagline:** Deposit once. A reactive contract buys for you on schedule — no keeper, no bot, no babysitting.
 - **Description:** (use README.md, sections "How it works" + "Why Reactive?")
-- **Repository:** TODO — push this repo to github.com/deniart865/autodca-reactive and paste the URL
+- **Repository:** https://github.com/deniart865/autodca-reactive (public, pushed 2026-12-03)
 - **Deployed contract addresses (Lasna, chain 5318007):** legacy stack deployed 2026-11-18 (see DEPLOY-LOG.md); **Omni pair redeployed 2026-12-03** (see DEPLOY-LOG.md §7)
   - USDt (TestToken): 0xa0Fc3740a90ae793494718f8bbE1e29022B9eb8F
   - rETHt (TestToken): 0xBd93dF91b0ebf8C344A7eA82f078078Bce15f23c
@@ -37,7 +37,7 @@
 
 ## Submission checklist
 
-- [ ] Repo public on GitHub
+- [x] Repo public on GitHub — https://github.com/deniart865/autodca-reactive (2026-12-03)
 - [x] Contracts deployed, addresses above filled in
 - [ ] At least one full loop executed on-chain (tick → callback → BuyExecuted) — Omni pair: tick → react() → CallbackRequest proven on-chain 2026-12-03; callback delivery pending network-side (see DEPLOY-LOG.md §7)
 - [x] Demo video recorded (autodca-demo.mp4, 90 s, 2026-12-03) — upload unlisted to YouTube at submit time
